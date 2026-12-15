@@ -14,6 +14,11 @@
             "text": "In Boston",
             "emoji": ":crab:",
             "duration": ""
-        }
+        },
+	"travel": {
+	    "text":"Traveling",
+	    "emoji": ":airplane:",
+	    "duration": ""
+	}
     }
 }
